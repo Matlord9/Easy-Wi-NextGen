@@ -17,7 +17,7 @@ jobs:
       run:
         working-directory: core
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Ensure non-root runner user
         uses: ./.github/actions/ensure-runner-user
@@ -37,7 +37,7 @@ jobs:
       run:
         working-directory: agent
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Ensure non-root runner user
         uses: ./.github/actions/ensure-runner-user
@@ -52,7 +52,7 @@ jobs:
       - self-hosted
       - linux
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Ensure non-root runner user
         uses: ./.github/actions/ensure-runner-user
